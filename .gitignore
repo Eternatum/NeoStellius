@@ -12,6 +12,16 @@ spigot.yml
 usercache.json
 version_history.json
 whitelist.json
+world
+world_nether
+world_the_end
+start.bat
+config.yml
+world/
+paper.jar
+start.txt
+logs
+logs/
 cache/mojang_1.21.8.jar
 config/paper-global.yml
 config/paper-world-defaults.yml
