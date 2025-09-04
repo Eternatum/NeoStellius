@@ -1,0 +1,16 @@
+sling:
+  Material: PAPER
+  Display: "Slingshot"
+  Template: crafting_template
+  Recipes:
+    null_test:
+      Type: SHAPED
+      Ingredients:
+      - STRING | LEATHER | STRING
+      - AIR | STICK | AIR
+      - AIR | STICK | AIR
+
+crude_bow:
+  Material: PAPER
+  Display: "Crude Bow"
+  Template: crafting_template

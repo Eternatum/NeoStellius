@@ -1,0 +1,11 @@
+crafting_template:
+  Material: PAPER
+  Recipes:
+    null_test:
+      Type: SHAPED
+      Conditions:
+      - gamemode{m=SURVIVAL} true
+      Ingredients:
+      - AIR | AIR | AIR
+      - AIR | AIR | AIR
+      - AIR | AIR | AIR
